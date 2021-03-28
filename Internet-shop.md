@@ -1,6 +1,6 @@
 ## **Интернет-магазин продовольственных товаров**
 ### **ER-диаграмма базы данных**
-![](https://sun9-28.userapi.com/impg/6CKg_wXux2vVpF0mOytXMHkQ_BzyCcecqlJNvw/6KARFm-Wf1Y.jpg?size=643x365&quality=96&sign=6f2a7487a55bdf3446e020d8c486464e&type=album)
+![Internet_shop](https://sun9-28.userapi.com/impg/6CKg_wXux2vVpF0mOytXMHkQ_BzyCcecqlJNvw/6KARFm-Wf1Y.jpg?size=643x365&quality=96&sign=6f2a7487a55bdf3446e020d8c486464e&type=album)
 
 ### **В базе данных хранится следующая информация:**
 1. Сведения о товарах (ингредиентах)
